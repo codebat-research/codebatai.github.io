@@ -4,11 +4,8 @@
    =========================== */
 
 /* Font Declarations */
-@font-face {
-    font-family: 'Mokoto';
-    src: url('../assets/font/mokoto/Mokoto.ttf') format('truetype');
-    font-weight: 400;
-}
+/* The logo wordmark now uses a pre-rendered Canva-exported image
+   (assets/logo-word-dark.png) instead of a live Mokoto webfont. */
 
 @font-face {
     font-family: 'Geist';
@@ -142,12 +139,9 @@ nav .container {
     transform: scale(1.05);
 }
 
-.logo span {
-    font-family: 'Mokoto', sans-serif;
-    font-weight: 400;
-    font-size: 24px;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
+.logo-word {
+    height: 28px !important;
+    width: auto;
 }
 
 .nav-links {
