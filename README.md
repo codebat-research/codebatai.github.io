@@ -1,6 +1,6 @@
 # codebatai.github.io
 
-Static site for Codebat Technology Inc., served from GitHub Pages at [codebat.ai](https://codebat.ai).
+Static site for Codebat Technologies Inc., served from GitHub Pages at [codebat.ai](https://codebat.ai).
 
 ## Tech Stack
 
@@ -22,7 +22,7 @@ Push to `main`. GitHub Pages serves the latest commit. The custom domain is conf
 
 ## License
 
-Copyright © 2026 Codebat Technology Inc. All rights reserved.
+Copyright © 2026 Codebat Technologies Inc. All rights reserved.
 
 ## Contact
 
