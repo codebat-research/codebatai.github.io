@@ -615,6 +615,7 @@
                 <div class="detail-content reveal">
                     <span class="sku-badge">SIGN</span>
                     <h2>Codebat Sign</h2>
+                    <p>No single person can sign alone. Powered by dedicated PQC hardware accelerators, the threshold signing engine distributes signing authority across your organization, so a compromised credential never means a compromised release. Our optimized threshold protocol significantly improves first-attempt success rates over standard ML-DSA implementations. Built on FIPS 204 ML-DSA.</p>
                     <div class="detail-stats">
                         <div class="stat-box">
                             <div class="value">FIPS 204</div>
@@ -636,12 +637,14 @@
                         <div class="code-line empty"></div>
                         <div class="code-line">$ codebat sign create \</div>
                         <div class="code-line">    --artifact <span class="string">release-v2.1.tar.gz</span> \</div>
+                        <div class="code-line">    --policy <span class="string">"require: 3-of-5"</span></div>
                         <div class="code-line empty"></div>
                         <div class="code-line"><span class="function">Collecting signatures...</span></div>
                         <div class="code-line">  <span class="string">✓ alice (approved)</span></div>
                         <div class="code-line">  <span class="string">✓ bob (approved)</span></div>
                         <div class="code-line">  <span class="string">✓ charlie (approved)</span></div>
                         <div class="code-line empty"></div>
+                        <div class="code-line"><span class="string">✓ Signature: ML-DSA-65 (FIPS 204)</span></div>
                         <span class="cursor"></span>
                     </div>
                 </div>
@@ -679,6 +682,7 @@
                         <div class="code-line">{</div>
                         <div class="code-line">  <span class="string">"ciphertext_id"</span>: <span class="string">"ctx_8f3a..."</span>,</div>
                         <div class="code-line">  <span class="string">"share_holder"</span>: <span class="string">"alice"</span>,</div>
+                        <div class="code-line">  <span class="string">"policy"</span>: <span class="string">"3-of-5"</span></div>
                         <div class="code-line">}</div>
                         <div class="code-line empty"></div>
                         <div class="code-line"><span class="function">Response:</span> <span class="string">200 OK</span></div>
