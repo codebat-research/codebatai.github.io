@@ -1361,26 +1361,16 @@
         .clients-section { background: var(--black); color: var(--white); }
         .case-card { margin-top: 64px; padding: 48px; border: 1px solid var(--gray-800); position: relative; }
         .case-card::before { content: ''; position: absolute; top: 0; left: 0; width: 48px; height: 3px; background: var(--signal); }
-        .case-card .industry { font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gray-500); margin-bottom: 16px; }
         .case-card h3 { font-size: 28px; font-weight: 500; letter-spacing: -0.02em; margin-bottom: 20px; }
-        .case-card > p { color: var(--gray-300); line-height: 1.7; max-width: 760px; }
         .case-quote { margin: 36px 0; padding-left: 24px; border-left: 3px solid var(--signal); }
         .case-quote p { font-size: 20px; line-height: 1.6; color: var(--white); }
         .case-quote cite { display: block; margin-top: 12px; font-style: normal; font-size: 14px; color: var(--gray-500); }
-        .case-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 8px; }
-        .case-stat { padding: 24px; border: 1px solid var(--gray-800); margin: -1px 0 0 -1px; }
-        .case-stat .num { font-size: 32px; font-weight: 500; color: var(--signal); }
-        .case-stat h4 { font-size: 15px; font-weight: 500; margin: 8px 0; }
-        .case-stat p { font-size: 13px; line-height: 1.6; color: var(--gray-500); }
         .case-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 32px; align-items: center; }
         .case-actions a { color: var(--white); }
-        .case-note { margin-top: 24px; font-size: 12px; color: var(--gray-500); line-height: 1.6; }
         @media (max-width: 900px) {
             .team-grid { grid-template-columns: 1fr; }
-            .case-stats { grid-template-columns: repeat(2, 1fr); }
             .case-card { padding: 32px; }
         }
-        @media (max-width: 560px) { .case-stats { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
@@ -1725,26 +1715,17 @@
     <!-- Clients & Collaborations Section -->
     <section class="clients-section" id="clients">
         <div class="container">
-            <div class="section-label reveal">Clients &amp; Collaborations</div>
-            <h2 class="section-title reveal">Independent Review for <em>Research</em></h2>
+            <div class="section-label reveal">Clients</div>
+            <h2 class="section-title reveal">Our <em>Clients</em></h2>
             <div class="case-card reveal">
-                <div class="industry">Research review &middot; Post-quantum cryptography</div>
                 <h3>ModulIsing</h3>
-                <p>Raymond Chang contributed input to the ModulIsing project from its idea phase onward and independently checked its experimental records and failure-bound arithmetic.</p>
                 <blockquote class="case-quote">
                     <p>&ldquo;Raymond Chang (Codebat Technologies), who has given significant input to this project since the idea phase and whose independent checks have brought it to where it is now.&rdquo;</p>
                     <cite>&mdash; G&ouml;ktu&#287; &#304;slamo&#287;lu, ModulIsing author &middot; NIST PQC Forum correspondence, 25 December 2026</cite>
                 </blockquote>
-                <div class="case-stats">
-                    <div class="case-stat"><div class="num">48</div><h4>Test 14 records</h4><p>Checked against both stage logs; medians, ratios and sign tests recomputed.</p></div>
-                    <div class="case-stat"><div class="num">8</div><h4>Cross-stage repeats</h4><p>Identified the F1/F2 seed overlap; stronger-field comparison 39/40 &rarr; 31/32 after exclusion.</p></div>
-                    <div class="case-stat"><div class="num">716</div><h4>Distinct F4 tasks</h4><p>Reciprocal same-target design: each target inverted under both rules.</p></div>
-                    <div class="case-stat"><div class="num">Exact</div><h4>Failure-bound arithmetic</h4><p>log&#8322; failure bounds recomputed from exact integer coefficients.</p></div>
-                </div>
                 <div class="case-actions">
                     <a href="https://github.com/goektug/ModulIsing" target="_blank" rel="noopener" class="btn btn-outline">View the Public Repository</a>
                 </div>
-                <p class="case-note">Selected examples from the public ModulIsing repository at revision d51c021b9cbd. These are research-review contributions, not independent solver replay, cryptographic certification, a security proof or an endorsement.</p>
             </div>
         </div>
     </section>
